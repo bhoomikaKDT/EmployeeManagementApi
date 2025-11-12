@@ -1,0 +1,34 @@
+# Visual Studio and build folders
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.pdb
+*.dbmdl
+*.log
+*.tmp
+*.cache
+*.ncrunch*
+*.resharper
+*.localhistory
+*.msscci
+*.vscode/
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Tt]emp/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+*.nuspec
+
+# Others
+*.DS_Store
+*.swp
+*.swo
+*.bak

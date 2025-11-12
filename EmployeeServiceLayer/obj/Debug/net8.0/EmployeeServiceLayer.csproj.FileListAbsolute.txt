@@ -1,0 +1,14 @@
+C:\Users\Bhoomika.k\source\repos\EmployeeManagement\EmployeeServiceLayer\obj\Debug\net8.0\EmployeeServiceLayer.csproj.AssemblyReference.cache
+C:\Users\Bhoomika.k\source\repos\EmployeeManagement\EmployeeServiceLayer\obj\Debug\net8.0\EmployeeServiceLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bhoomika.k\source\repos\EmployeeManagement\EmployeeServiceLayer\obj\Debug\net8.0\EmployeeServiceLayer.AssemblyInfoInputs.cache
+C:\Users\Bhoomika.k\source\repos\EmployeeManagement\EmployeeServiceLayer\obj\Debug\net8.0\EmployeeServiceLayer.AssemblyInfo.cs
+C:\Users\Bhoomika.k\source\repos\EmployeeManagement\EmployeeServiceLayer\obj\Debug\net8.0\EmployeeServiceLayer.csproj.CoreCompileInputs.cache
+C:\Users\Bhoomika.k\source\repos\EmployeeManagement\EmployeeServiceLayer\bin\Debug\net8.0\EmployeeServiceLayer.deps.json
+C:\Users\Bhoomika.k\source\repos\EmployeeManagement\EmployeeServiceLayer\bin\Debug\net8.0\EmployeeServiceLayer.runtimeconfig.json
+C:\Users\Bhoomika.k\source\repos\EmployeeManagement\EmployeeServiceLayer\bin\Debug\net8.0\EmployeeServiceLayer.dll
+C:\Users\Bhoomika.k\source\repos\EmployeeManagement\EmployeeServiceLayer\bin\Debug\net8.0\EmployeeServiceLayer.pdb
+C:\Users\Bhoomika.k\source\repos\EmployeeManagement\EmployeeServiceLayer\obj\Debug\net8.0\EmployeeServiceLayer.dll
+C:\Users\Bhoomika.k\source\repos\EmployeeManagement\EmployeeServiceLayer\obj\Debug\net8.0\refint\EmployeeServiceLayer.dll
+C:\Users\Bhoomika.k\source\repos\EmployeeManagement\EmployeeServiceLayer\obj\Debug\net8.0\EmployeeServiceLayer.pdb
+C:\Users\Bhoomika.k\source\repos\EmployeeManagement\EmployeeServiceLayer\obj\Debug\net8.0\EmployeeServiceLayer.genruntimeconfig.cache
+C:\Users\Bhoomika.k\source\repos\EmployeeManagement\EmployeeServiceLayer\obj\Debug\net8.0\ref\EmployeeServiceLayer.dll
